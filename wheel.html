@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Purple Lucky Wheel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         MAIN CONTAINER
+    ========================== -->
+    <main class="container">
+
+        <!-- =========================
+             BANNER EVENT
+        ========================== -->
+        <section class="banner-section">
+
+            <!--
+                Nanti ganti src dengan banner kamu.
+                Contoh:
+                src="banner.jpg"
+            -->
+            <div class="banner">
+                <img
+                    id="eventBanner"
+                    src="banner.jpg"
+                    alt="Event Banner"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TITLE
+        ========================== -->
+        <header class="header">
+
+            <p class="eyebrow">
+                ✦ CLAY'S GACHA SYSTEM ✦
+            </p>
+
+            <h1>
+                IMUT'S <span>LUCKY WHEEL</span>
+            </h1>
+
+            <p class="subtitle">
+                CLAY JUNIOR • x • MUTMUTIMUT
+            </p>
+
+        </header>
+
+
+        <!-- =========================
+             SPIN WHEEL AREA
+        ========================== -->
+        <section class="wheel-section">
+
+            <div class="wheel-container">
+
+                <!-- Pointer -->
+                <div class="wheel-pointer">
+                    ▼
+                </div>
+
+                <!-- Wheel -->
+                <div class="wheel-wrapper">
+
+                    <canvas
+                        id="wheel"
+                        width="700"
+                        height="700">
+                    </canvas>
+
+                    <!-- Center Button -->
+                    <div class="wheel-center">
+
+                        <span>SPIN</span>
+
+                        <small>
+                            LUCKY
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 CONTROL PANEL
+            ========================== -->
+            <div class="control-panel">
+
+                <!-- Timer -->
+                <div class="timer-box">
+
+                    <p>
+                        TIME REMAINING
+                    </p>
+
+                    <div id="timer">
+                        15:00
+                    </div>
+
+                    <span id="status">
+                        READY TO START
+                    </span>
+
+                </div>
+
+
+                <!-- Start -->
+                <button
+                    id="startBtn"
+                    class="start-btn">
+
+                    START GACHA
+
+                </button>
+
+
+                <!-- Reset -->
+                <button
+                    id="resetBtn"
+                    class="reset-btn">
+
+                    RESET
+
+                </button>
+
+
+                <!-- =========================
+                     MEMBER LIST
+                ========================== -->
+                <div class="members-box">
+
+                    <div class="members-header">
+
+                        <span>
+                            MEMBERS
+                        </span>
+
+                        <strong id="memberCount">
+                            13/13
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        id="memberList"
+                        class="member-list">
+
+                        <!--
+                            Member akan dibuat
+                            otomatis oleh JavaScript.
+                        -->
+
+                    </div>
+
+                </div>
+
+
+                <!-- Fair Chance -->
+                <div class="fairness-box">
+
+                    <span>
+                        ⚖️ FAIR CHANCE
+                    </span>
+
+                    <strong>
+                        7.69% EACH
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WINNER POPUP
+        ========================== -->
+        <section
+            id="winnerOverlay"
+            class="winner-overlay">
+
+            <div class="winner-box">
+
+                <div class="winner-sparkle">
+                    ✦ ✦ ✦
+                </div>
+
+                <p>
+                    CONGRATULATIONS
+                </p>
+
+                <h2 id="winnerName">
+                    WINNER
+                </h2>
+
+                <div class="winner-line"></div>
+
+                <span>
+                    YOU'VE BEEN SELECTED!
+                </span>
+
+                <button
+                    id="closeWinner"
+                    class="close-btn">
+
+                    CONTINUE
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+        <footer>
+
+            <span>
+                ⚡ PURPLE GACHA SYSTEM
+            </span>
+
+            <span>
+                13 MEMBERS • 1 WINNER
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
